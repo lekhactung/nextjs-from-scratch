@@ -1,5 +1,5 @@
-# DAY 1 
-Stage 1 starts with computers, files, and programs.A computer receives input, processes information, and produces output. When you click a button, your click is input. The computer processes it, and a change on the screen is output.
+# STAGE 1 - DAY 1 
+**Stage 1** starts with computers, files, and programs.A computer receives input, processes information, and produces output. When you click a button, your click is input. The computer processes it, and a change on the screen is output.
 
 Four parts help this happen:
 Part |What it does| Example
